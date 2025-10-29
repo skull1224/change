@@ -1,0 +1,916 @@
+﻿<?xml version="1.0" ?>
+<PsychoPy2experiment encoding="utf-8" version="2025.1.1">
+  <Settings>
+    <Param val="3" valType="str" updates="None" name="Audio latency priority"/>
+    <Param val="ptb" valType="str" updates="None" name="Audio lib"/>
+    <Param val="" valType="str" updates="None" name="Completed URL"/>
+    <Param val="auto" valType="str" updates="None" name="Data file delimiter"/>
+    <Param val="u'data/%s_%s_%s' % (expInfo['participant'], expName, expInfo['date'])" valType="code" updates="None" name="Data filename"/>
+    <Param val="True" valType="bool" updates="None" name="Enable Escape"/>
+    <Param val="Thank you for your patience." valType="str" updates="None" name="End Message"/>
+    <Param val="{'Student_ID': 'f&quot;{randint(0, 999999):06.0f}&quot;', 'Gender': 'M', 'AGE': '21'}" valType="code" updates="None" name="Experiment info"/>
+    <Param val="True" valType="bool" updates="None" name="Force stereo"/>
+    <Param val="True" valType="bool" updates="None" name="Full-screen window"/>
+    <Param val="" valType="str" updates="None" name="HTML path"/>
+    <Param val="" valType="str" updates="None" name="Incomplete URL"/>
+    <Param val="testMonitor" valType="str" updates="None" name="Monitor"/>
+    <Param val="['list1.xlsx', 'list2.xlsx', 'list3.xlsx', 'list4.xlsx']" valType="list" updates="None" name="Resources"/>
+    <Param val="False" valType="bool" updates="None" name="Save csv file"/>
+    <Param val="False" valType="bool" updates="None" name="Save excel file"/>
+    <Param val="False" valType="bool" updates="None" name="Save hdf5 file"/>
+    <Param val="True" valType="bool" updates="None" name="Save log file"/>
+    <Param val="True" valType="bool" updates="None" name="Save psydat file"/>
+    <Param val="True" valType="bool" updates="None" name="Save wide csv file"/>
+    <Param val="1" valType="num" updates="None" name="Screen"/>
+    <Param val="True" valType="bool" updates="None" name="Show info dlg"/>
+    <Param val="False" valType="bool" updates="None" name="Show mouse"/>
+    <Param val="height" valType="str" updates="None" name="Units"/>
+    <Param val="" valType="str" updates="None" name="Use version"/>
+    <Param val="[1920, 1080]" valType="list" updates="None" name="Window size (pixels)"/>
+    <Param val="none" valType="str" updates="None" name="backgroundFit"/>
+    <Param val="" valType="str" updates="None" name="backgroundImg"/>
+    <Param val="avg" valType="str" updates="None" name="blendMode"/>
+    <Param val="float" valType="str" updates="None" name="clockFormat"/>
+    <Param val="{'thisRow.t': 'priority.CRITICAL', 'expName': 'priority.LOW'}" valType="dict" updates="None" name="colPriority"/>
+    <Param val="$[0,0,0]" valType="color" updates="None" name="color"/>
+    <Param val="rgb" valType="str" updates="None" name="colorSpace"/>
+    <Param val="warning" valType="code" updates="None" name="consoleLoggingLevel"/>
+    <Param val="default" valType="str" updates="None" name="ecSampleRate"/>
+    <Param val="100.1.1.1" valType="str" updates="None" name="elAddress"/>
+    <Param val="FILTER_LEVEL_2" valType="str" updates="None" name="elDataFiltering"/>
+    <Param val="FILTER_LEVEL_OFF" valType="str" updates="None" name="elLiveFiltering"/>
+    <Param val="EYELINK 1000 DESKTOP" valType="str" updates="None" name="elModel"/>
+    <Param val="ELLIPSE_FIT" valType="str" updates="None" name="elPupilAlgorithm"/>
+    <Param val="PUPIL_AREA" valType="str" updates="None" name="elPupilMeasure"/>
+    <Param val="1000" valType="num" updates="None" name="elSampleRate"/>
+    <Param val="False" valType="bool" updates="None" name="elSimMode"/>
+    <Param val="RIGHT_EYE" valType="str" updates="None" name="elTrackEyes"/>
+    <Param val="PUPIL_CR_TRACKING" valType="str" updates="None" name="elTrackingMode"/>
+    <Param val="21-1 실험" valType="str" updates="None" name="expName"/>
+    <Param val="" valType="str" updates="None" name="expVersion"/>
+    <Param val="on Sync" valType="str" updates="None" name="exportHTML"/>
+    <Param val="None" valType="str" updates="None" name="eyetracker"/>
+    <Param val="" valType="code" updates="None" name="frameRate"/>
+    <Param val="Attempting to measure frame rate of screen, please wait..." valType="str" updates="None" name="frameRateMsg"/>
+    <Param val="127.0.0.1" valType="str" updates="None" name="gpAddress"/>
+    <Param val="4242" valType="num" updates="None" name="gpPort"/>
+    <Param val="PsychToolbox" valType="str" updates="None" name="keyboardBackend"/>
+    <Param val="info" valType="code" updates="None" name="logging level"/>
+    <Param val="True" valType="bool" updates="None" name="measureFrameRate"/>
+    <Param val="('MIDDLE_BUTTON',)" valType="list" updates="None" name="mgBlink"/>
+    <Param val="CONTINUOUS" valType="str" updates="None" name="mgMove"/>
+    <Param val="0.5" valType="num" updates="None" name="mgSaccade"/>
+    <Param val="neon.local" valType="str" updates="None" name="plCompanionAddress"/>
+    <Param val="8080" valType="num" updates="None" name="plCompanionPort"/>
+    <Param val="True" valType="bool" updates="None" name="plCompanionRecordingEnabled"/>
+    <Param val="0.6" valType="num" updates="None" name="plConfidenceThreshold"/>
+    <Param val="True" valType="bool" updates="None" name="plPupilCaptureRecordingEnabled"/>
+    <Param val="" valType="str" updates="None" name="plPupilCaptureRecordingLocation"/>
+    <Param val="127.0.0.1" valType="str" updates="None" name="plPupilRemoteAddress"/>
+    <Param val="50020" valType="num" updates="None" name="plPupilRemotePort"/>
+    <Param val="1000" valType="num" updates="None" name="plPupilRemoteTimeoutMs"/>
+    <Param val="False" valType="bool" updates="None" name="plPupillometryOnly"/>
+    <Param val="psychopy_iohub_surface" valType="str" updates="None" name="plSurfaceName"/>
+    <Param val="0" valType="code" updates="None" name="runMode"/>
+    <Param val="False" valType="bool" updates="None" name="rush"/>
+    <Param val="time" valType="str" updates="None" name="sortColumns"/>
+    <Param val="" valType="str" updates="None" name="tbLicenseFile"/>
+    <Param val="" valType="str" updates="None" name="tbModel"/>
+    <Param val="60" valType="num" updates="None" name="tbSampleRate"/>
+    <Param val="" valType="str" updates="None" name="tbSerialNo"/>
+    <Param val="pyglet" valType="str" updates="None" name="winBackend"/>
+  </Settings>
+  <Routines>
+    <Routine name="introduction">
+      <RoutineSettingsComponent name="introduction" plugin="None">
+        <Param val="none" valType="str" updates="None" name="backgroundFit"/>
+        <Param val="" valType="str" updates="None" name="backgroundImg"/>
+        <Param val="$[0,0,0]" valType="color" updates="None" name="color"/>
+        <Param val="rgb" valType="str" updates="None" name="colorSpace"/>
+        <Param val="" valType="str" updates="constant" name="desc"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="False" valType="code" updates="None" name="forceNonSlip"/>
+        <Param val="introduction" valType="code" updates="None" name="name"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="constant" name="skipIf"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="False" valType="bool" updates="None" name="useWindowParams"/>
+      </RoutineSettingsComponent>
+      <TextComponent name="intro_text" plugin="None">
+        <Param val="white" valType="color" updates="constant" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="False" valType="code" updates="constant" name="draggable"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="None" valType="str" updates="constant" name="flip"/>
+        <Param val="arial" valType="str" updates="constant" name="font"/>
+        <Param val="LTR" valType="str" updates="None" name="languageStyle"/>
+        <Param val="0.05" valType="num" updates="constant" name="letterHeight"/>
+        <Param val="intro_text" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="(0, 0)" valType="list" updates="constant" name="pos"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="안녕하세요.&amp;#10;본 실험에 참여해주셔서 감사합니다. &amp;#10;&amp;#10;화면에 제시되는 두 번째 자극이 단어라고 생각되면 j를,&amp;#10;단어가 아니라고 생각되면 f 를 눌러주세요.&amp;#10;제시되는 자극에 최대한 빠르고 정확하게 응답해주세요.&amp;#10;&amp;#10;스페이스바를 누르면 실험이 시작됩니다." valType="str" updates="constant" name="text"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+        <Param val="" valType="num" updates="constant" name="wrapWidth"/>
+      </TextComponent>
+      <KeyboardComponent name="key_resp" plugin="None">
+        <Param val="'space'" valType="list" updates="constant" name="allowedKeys"/>
+        <Param val="" valType="str" updates="constant" name="correctAns"/>
+        <Param val="" valType="str" updates="None" name="deviceLabel"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="True" valType="bool" updates="constant" name="discard previous"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="True" valType="bool" updates="constant" name="forceEndRoutine"/>
+        <Param val="key_resp" valType="code" updates="None" name="name"/>
+        <Param val="press" valType="str" updates="constant" name="registerOn"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="last key" valType="str" updates="constant" name="store"/>
+        <Param val="False" valType="bool" updates="constant" name="storeCorrect"/>
+        <Param val="True" valType="bool" updates="constant" name="syncScreenRefresh"/>
+      </KeyboardComponent>
+      <CodeComponent name="code" plugin="None">
+        <Param val="" valType="extendedCode" updates="constant" name="Before Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Before JS Experiment"/>
+        <Param val="# 참가자 ID로 리스트 결정&amp;#10;list_id = (int(expInfo['participant']) % 4) + 1&amp;#10;conditions_file = f&quot;list{list_id}.xlsx&quot;&amp;#10;print(f&quot;Participant {expInfo['participant']} → {conditions_file}&quot;)" valType="extendedCode" updates="constant" name="Begin Experiment"/>
+        <Param val="list_id = ((Number.parseInt(expInfo[&quot;participant&quot;]) % 4) + 1);&amp;#10;conditions_file = `list${list_id}.xlsx`;&amp;#10;console.log(`Participant ${expInfo[&quot;participant&quot;]} → ${conditions_file}`);&amp;#10;" valType="extendedCode" updates="constant" name="Begin JS Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin JS Routine"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin Routine"/>
+        <Param val="Auto-&gt;JS" valType="str" updates="None" name="Code Type"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Each Frame"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Each JS Frame"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End JS Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End JS Routine"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End Routine"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="code" valType="code" updates="None" name="name"/>
+      </CodeComponent>
+    </Routine>
+    <Routine name="visual_masking">
+      <RoutineSettingsComponent name="visual_masking" plugin="None">
+        <Param val="none" valType="str" updates="None" name="backgroundFit"/>
+        <Param val="" valType="str" updates="None" name="backgroundImg"/>
+        <Param val="$[0,0,0]" valType="color" updates="None" name="color"/>
+        <Param val="rgb" valType="str" updates="None" name="colorSpace"/>
+        <Param val="" valType="str" updates="constant" name="desc"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="False" valType="code" updates="None" name="forceNonSlip"/>
+        <Param val="visual_masking" valType="code" updates="None" name="name"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="constant" name="skipIf"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="False" valType="bool" updates="None" name="useWindowParams"/>
+      </RoutineSettingsComponent>
+      <TextComponent name="masking" plugin="None">
+        <Param val="white" valType="color" updates="constant" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="False" valType="code" updates="constant" name="draggable"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="None" valType="str" updates="constant" name="flip"/>
+        <Param val="Arial" valType="str" updates="constant" name="font"/>
+        <Param val="LTR" valType="str" updates="None" name="languageStyle"/>
+        <Param val="0.05" valType="num" updates="constant" name="letterHeight"/>
+        <Param val="masking" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="(0, 0)" valType="list" updates="constant" name="pos"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="0.5" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="####" valType="str" updates="constant" name="text"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+        <Param val="" valType="num" updates="constant" name="wrapWidth"/>
+      </TextComponent>
+    </Routine>
+    <Routine name="instruction">
+      <RoutineSettingsComponent name="instruction" plugin="None">
+        <Param val="none" valType="str" updates="None" name="backgroundFit"/>
+        <Param val="" valType="str" updates="None" name="backgroundImg"/>
+        <Param val="$[0,0,0]" valType="color" updates="None" name="color"/>
+        <Param val="rgb" valType="str" updates="None" name="colorSpace"/>
+        <Param val="" valType="str" updates="constant" name="desc"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="False" valType="code" updates="None" name="forceNonSlip"/>
+        <Param val="instruction" valType="code" updates="None" name="name"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="constant" name="skipIf"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="False" valType="bool" updates="None" name="useWindowParams"/>
+      </RoutineSettingsComponent>
+    </Routine>
+    <Routine name="target">
+      <RoutineSettingsComponent name="target" plugin="None">
+        <Param val="none" valType="str" updates="None" name="backgroundFit"/>
+        <Param val="" valType="str" updates="None" name="backgroundImg"/>
+        <Param val="$[0,0,0]" valType="color" updates="None" name="color"/>
+        <Param val="rgb" valType="str" updates="None" name="colorSpace"/>
+        <Param val="" valType="str" updates="constant" name="desc"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="False" valType="code" updates="None" name="forceNonSlip"/>
+        <Param val="target" valType="code" updates="None" name="name"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="constant" name="skipIf"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="False" valType="bool" updates="None" name="useWindowParams"/>
+      </RoutineSettingsComponent>
+      <TextComponent name="target_text" plugin="None">
+        <Param val="white" valType="color" updates="constant" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="False" valType="code" updates="constant" name="draggable"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="None" valType="str" updates="constant" name="flip"/>
+        <Param val="Arial" valType="str" updates="constant" name="font"/>
+        <Param val="LTR" valType="str" updates="None" name="languageStyle"/>
+        <Param val="0.05" valType="num" updates="constant" name="letterHeight"/>
+        <Param val="target_text" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="(0, 0)" valType="list" updates="constant" name="pos"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="0.5" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="$phono_target" valType="str" updates="set every repeat" name="text"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+        <Param val="" valType="num" updates="constant" name="wrapWidth"/>
+      </TextComponent>
+      <KeyboardComponent name="key_resp_3" plugin="None">
+        <Param val="'j','f'" valType="list" updates="constant" name="allowedKeys"/>
+        <Param val="$corr_answer" valType="str" updates="constant" name="correctAns"/>
+        <Param val="" valType="str" updates="None" name="deviceLabel"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="True" valType="bool" updates="constant" name="discard previous"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="True" valType="bool" updates="constant" name="forceEndRoutine"/>
+        <Param val="key_resp_3" valType="code" updates="None" name="name"/>
+        <Param val="press" valType="str" updates="constant" name="registerOn"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="last key" valType="str" updates="constant" name="store"/>
+        <Param val="True" valType="bool" updates="constant" name="storeCorrect"/>
+        <Param val="True" valType="bool" updates="constant" name="syncScreenRefresh"/>
+      </KeyboardComponent>
+    </Routine>
+    <Routine name="finishing">
+      <RoutineSettingsComponent name="finishing" plugin="None">
+        <Param val="none" valType="str" updates="None" name="backgroundFit"/>
+        <Param val="" valType="str" updates="None" name="backgroundImg"/>
+        <Param val="$[0,0,0]" valType="color" updates="None" name="color"/>
+        <Param val="rgb" valType="str" updates="None" name="colorSpace"/>
+        <Param val="" valType="str" updates="constant" name="desc"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="False" valType="code" updates="None" name="forceNonSlip"/>
+        <Param val="finishing" valType="code" updates="None" name="name"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="constant" name="skipIf"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="False" valType="bool" updates="None" name="useWindowParams"/>
+      </RoutineSettingsComponent>
+      <TextComponent name="text" plugin="None">
+        <Param val="white" valType="color" updates="constant" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="False" valType="code" updates="constant" name="draggable"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="None" valType="str" updates="constant" name="flip"/>
+        <Param val="arial" valType="str" updates="constant" name="font"/>
+        <Param val="LTR" valType="str" updates="None" name="languageStyle"/>
+        <Param val="0.05" valType="num" updates="constant" name="letterHeight"/>
+        <Param val="text" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="(0, 0)" valType="list" updates="constant" name="pos"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="실험이 끝났습니다.&amp;#10;참가해주셔서 감사합니다. " valType="str" updates="constant" name="text"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+        <Param val="" valType="num" updates="constant" name="wrapWidth"/>
+      </TextComponent>
+    </Routine>
+    <Routine name="prime_shortSOA">
+      <RoutineSettingsComponent name="prime_shortSOA" plugin="None">
+        <Param val="none" valType="str" updates="None" name="backgroundFit"/>
+        <Param val="" valType="str" updates="None" name="backgroundImg"/>
+        <Param val="$[0,0,0]" valType="color" updates="None" name="color"/>
+        <Param val="rgb" valType="str" updates="None" name="colorSpace"/>
+        <Param val="" valType="str" updates="constant" name="desc"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="False" valType="code" updates="None" name="forceNonSlip"/>
+        <Param val="prime_shortSOA" valType="code" updates="None" name="name"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="constant" name="skipIf"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="False" valType="bool" updates="None" name="useWindowParams"/>
+      </RoutineSettingsComponent>
+      <TextComponent name="prime_text" plugin="None">
+        <Param val="white" valType="color" updates="constant" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="False" valType="code" updates="constant" name="draggable"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="None" valType="str" updates="constant" name="flip"/>
+        <Param val="Arial" valType="str" updates="constant" name="font"/>
+        <Param val="LTR" valType="str" updates="None" name="languageStyle"/>
+        <Param val="0.05" valType="num" updates="constant" name="letterHeight"/>
+        <Param val="prime_text" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="(0, 0)" valType="list" updates="constant" name="pos"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="0.07" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="$prime" valType="str" updates="set every repeat" name="text"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+        <Param val="" valType="num" updates="constant" name="wrapWidth"/>
+      </TextComponent>
+    </Routine>
+    <Routine name="visual_masking2">
+      <RoutineSettingsComponent name="visual_masking2" plugin="None">
+        <Param val="none" valType="str" updates="None" name="backgroundFit"/>
+        <Param val="" valType="str" updates="None" name="backgroundImg"/>
+        <Param val="$[0,0,0]" valType="color" updates="None" name="color"/>
+        <Param val="rgb" valType="str" updates="None" name="colorSpace"/>
+        <Param val="" valType="str" updates="constant" name="desc"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="False" valType="code" updates="None" name="forceNonSlip"/>
+        <Param val="visual_masking2" valType="code" updates="None" name="name"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="constant" name="skipIf"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="False" valType="bool" updates="None" name="useWindowParams"/>
+      </RoutineSettingsComponent>
+      <TextComponent name="visual_masking2_text" plugin="None">
+        <Param val="white" valType="color" updates="constant" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="False" valType="code" updates="constant" name="draggable"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="None" valType="str" updates="constant" name="flip"/>
+        <Param val="arial" valType="str" updates="constant" name="font"/>
+        <Param val="LTR" valType="str" updates="None" name="languageStyle"/>
+        <Param val="0.05" valType="num" updates="constant" name="letterHeight"/>
+        <Param val="visual_masking2_text" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="(0, 0)" valType="list" updates="constant" name="pos"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="0.5" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="####" valType="str" updates="constant" name="text"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+        <Param val="" valType="num" updates="constant" name="wrapWidth"/>
+      </TextComponent>
+    </Routine>
+    <Routine name="prime_longSOA">
+      <RoutineSettingsComponent name="prime_longSOA" plugin="None">
+        <Param val="none" valType="str" updates="None" name="backgroundFit"/>
+        <Param val="" valType="str" updates="None" name="backgroundImg"/>
+        <Param val="$[0,0,0]" valType="color" updates="None" name="color"/>
+        <Param val="rgb" valType="str" updates="None" name="colorSpace"/>
+        <Param val="" valType="str" updates="constant" name="desc"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="False" valType="code" updates="None" name="forceNonSlip"/>
+        <Param val="prime_longSOA" valType="code" updates="None" name="name"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="constant" name="skipIf"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="False" valType="bool" updates="None" name="useWindowParams"/>
+      </RoutineSettingsComponent>
+      <TextComponent name="prime2_text" plugin="None">
+        <Param val="white" valType="color" updates="constant" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="False" valType="code" updates="constant" name="draggable"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="None" valType="str" updates="constant" name="flip"/>
+        <Param val="Arial" valType="str" updates="constant" name="font"/>
+        <Param val="LTR" valType="str" updates="None" name="languageStyle"/>
+        <Param val="0.05" valType="num" updates="constant" name="letterHeight"/>
+        <Param val="prime2_text" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="(0, 0)" valType="list" updates="constant" name="pos"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="0.15" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="$prime" valType="str" updates="set every repeat" name="text"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+        <Param val="" valType="num" updates="constant" name="wrapWidth"/>
+      </TextComponent>
+    </Routine>
+    <Routine name="target2">
+      <RoutineSettingsComponent name="target2" plugin="None">
+        <Param val="none" valType="str" updates="None" name="backgroundFit"/>
+        <Param val="" valType="str" updates="None" name="backgroundImg"/>
+        <Param val="$[0,0,0]" valType="color" updates="None" name="color"/>
+        <Param val="rgb" valType="str" updates="None" name="colorSpace"/>
+        <Param val="" valType="str" updates="constant" name="desc"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="False" valType="code" updates="None" name="forceNonSlip"/>
+        <Param val="target2" valType="code" updates="None" name="name"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="constant" name="skipIf"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="False" valType="bool" updates="None" name="useWindowParams"/>
+      </RoutineSettingsComponent>
+      <TextComponent name="target2_text" plugin="None">
+        <Param val="white" valType="color" updates="constant" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="False" valType="code" updates="constant" name="draggable"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="None" valType="str" updates="constant" name="flip"/>
+        <Param val="Arial" valType="str" updates="constant" name="font"/>
+        <Param val="LTR" valType="str" updates="None" name="languageStyle"/>
+        <Param val="0.05" valType="num" updates="constant" name="letterHeight"/>
+        <Param val="target2_text" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="(0, 0)" valType="list" updates="constant" name="pos"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="0.5" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="$target" valType="str" updates="set every repeat" name="text"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+        <Param val="" valType="num" updates="constant" name="wrapWidth"/>
+      </TextComponent>
+      <KeyboardComponent name="key_resp_4" plugin="None">
+        <Param val="'j','f'" valType="list" updates="constant" name="allowedKeys"/>
+        <Param val="$correct_answer" valType="str" updates="constant" name="correctAns"/>
+        <Param val="" valType="str" updates="None" name="deviceLabel"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="False" valType="bool" updates="constant" name="discard previous"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="True" valType="bool" updates="constant" name="forceEndRoutine"/>
+        <Param val="key_resp_4" valType="code" updates="None" name="name"/>
+        <Param val="press" valType="str" updates="constant" name="registerOn"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="last key" valType="str" updates="constant" name="store"/>
+        <Param val="True" valType="bool" updates="constant" name="storeCorrect"/>
+        <Param val="True" valType="bool" updates="constant" name="syncScreenRefresh"/>
+      </KeyboardComponent>
+    </Routine>
+    <Routine name="suspending">
+      <RoutineSettingsComponent name="suspending" plugin="None">
+        <Param val="none" valType="str" updates="None" name="backgroundFit"/>
+        <Param val="" valType="str" updates="None" name="backgroundImg"/>
+        <Param val="$[0,0,0]" valType="color" updates="None" name="color"/>
+        <Param val="rgb" valType="str" updates="None" name="colorSpace"/>
+        <Param val="" valType="str" updates="constant" name="desc"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="False" valType="code" updates="None" name="forceNonSlip"/>
+        <Param val="suspending" valType="code" updates="None" name="name"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="constant" name="skipIf"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="False" valType="bool" updates="None" name="useWindowParams"/>
+      </RoutineSettingsComponent>
+      <TextComponent name="suspending_text" plugin="None">
+        <Param val="white" valType="color" updates="constant" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="False" valType="code" updates="constant" name="draggable"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="None" valType="str" updates="constant" name="flip"/>
+        <Param val="arial" valType="str" updates="constant" name="font"/>
+        <Param val="LTR" valType="str" updates="None" name="languageStyle"/>
+        <Param val="0.05" valType="num" updates="constant" name="letterHeight"/>
+        <Param val="suspending_text" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="(0, 0)" valType="list" updates="constant" name="pos"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="30" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="첫 번째 세션이 끝났습니다. &amp;#10;30초의 쉬는 시간 후, 두 번째 세션이 시작됩니다. " valType="str" updates="constant" name="text"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+        <Param val="" valType="num" updates="constant" name="wrapWidth"/>
+      </TextComponent>
+    </Routine>
+    <Routine name="introduction_3">
+      <RoutineSettingsComponent name="introduction_3" plugin="None">
+        <Param val="none" valType="str" updates="None" name="backgroundFit"/>
+        <Param val="" valType="str" updates="None" name="backgroundImg"/>
+        <Param val="$[0,0,0]" valType="color" updates="None" name="color"/>
+        <Param val="rgb" valType="str" updates="None" name="colorSpace"/>
+        <Param val="" valType="str" updates="constant" name="desc"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="False" valType="code" updates="None" name="forceNonSlip"/>
+        <Param val="introduction_3" valType="code" updates="None" name="name"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="constant" name="skipIf"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="False" valType="bool" updates="None" name="useWindowParams"/>
+      </RoutineSettingsComponent>
+      <TextComponent name="introduction_2text" plugin="None">
+        <Param val="white" valType="color" updates="constant" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="False" valType="code" updates="constant" name="draggable"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="None" valType="str" updates="constant" name="flip"/>
+        <Param val="Arial" valType="str" updates="constant" name="font"/>
+        <Param val="LTR" valType="str" updates="None" name="languageStyle"/>
+        <Param val="0.05" valType="num" updates="constant" name="letterHeight"/>
+        <Param val="introduction_2text" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="(0, 0)" valType="list" updates="constant" name="pos"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="제시되는 단어에 최대한 빠르고 정확하게 응답해주세요. &amp;#10;준비가 모두 완료되셨다면 스페이스 바를 눌러주세요.&amp;#10;본 실험이 바로 시행됩니다. " valType="str" updates="constant" name="text"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+        <Param val="" valType="num" updates="constant" name="wrapWidth"/>
+      </TextComponent>
+      <KeyboardComponent name="key_resp_5" plugin="None">
+        <Param val="'space'" valType="list" updates="constant" name="allowedKeys"/>
+        <Param val="" valType="str" updates="constant" name="correctAns"/>
+        <Param val="" valType="str" updates="None" name="deviceLabel"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="True" valType="bool" updates="constant" name="discard previous"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="True" valType="bool" updates="constant" name="forceEndRoutine"/>
+        <Param val="key_resp_5" valType="code" updates="None" name="name"/>
+        <Param val="press" valType="str" updates="constant" name="registerOn"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="last key" valType="str" updates="constant" name="store"/>
+        <Param val="False" valType="bool" updates="constant" name="storeCorrect"/>
+        <Param val="True" valType="bool" updates="constant" name="syncScreenRefresh"/>
+      </KeyboardComponent>
+    </Routine>
+    <Routine name="introduction_2">
+      <RoutineSettingsComponent name="introduction_2" plugin="None">
+        <Param val="none" valType="str" updates="None" name="backgroundFit"/>
+        <Param val="" valType="str" updates="None" name="backgroundImg"/>
+        <Param val="$[0,0,0]" valType="color" updates="None" name="color"/>
+        <Param val="rgb" valType="str" updates="None" name="colorSpace"/>
+        <Param val="" valType="str" updates="constant" name="desc"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="False" valType="code" updates="None" name="forceNonSlip"/>
+        <Param val="introduction_2" valType="code" updates="None" name="name"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="constant" name="skipIf"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="False" valType="bool" updates="None" name="useWindowParams"/>
+      </RoutineSettingsComponent>
+      <TextComponent name="text_2" plugin="None">
+        <Param val="white" valType="color" updates="constant" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="False" valType="code" updates="constant" name="draggable"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="None" valType="str" updates="constant" name="flip"/>
+        <Param val="Arial" valType="str" updates="constant" name="font"/>
+        <Param val="LTR" valType="str" updates="None" name="languageStyle"/>
+        <Param val="0.05" valType="num" updates="constant" name="letterHeight"/>
+        <Param val="text_2" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="(0, 0)" valType="list" updates="constant" name="pos"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="두 번째 제시되는 단어가 실제로 존재하는 단어라고 생각되면 J 키를,&amp;#10;실제로 존재하지 않는 단어라고 생각되면 K 키를 눌러주세요." valType="str" updates="constant" name="text"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+        <Param val="" valType="num" updates="constant" name="wrapWidth"/>
+      </TextComponent>
+      <KeyboardComponent name="key_resp_6" plugin="None">
+        <Param val="'space'" valType="list" updates="constant" name="allowedKeys"/>
+        <Param val="" valType="str" updates="constant" name="correctAns"/>
+        <Param val="" valType="str" updates="None" name="deviceLabel"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="True" valType="bool" updates="constant" name="discard previous"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="True" valType="bool" updates="constant" name="forceEndRoutine"/>
+        <Param val="key_resp_6" valType="code" updates="None" name="name"/>
+        <Param val="press" valType="str" updates="constant" name="registerOn"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="last key" valType="str" updates="constant" name="store"/>
+        <Param val="False" valType="bool" updates="constant" name="storeCorrect"/>
+        <Param val="True" valType="bool" updates="constant" name="syncScreenRefresh"/>
+      </KeyboardComponent>
+    </Routine>
+    <Routine name="fixation">
+      <RoutineSettingsComponent name="fixation" plugin="None">
+        <Param val="none" valType="str" updates="None" name="backgroundFit"/>
+        <Param val="" valType="str" updates="None" name="backgroundImg"/>
+        <Param val="$[0,0,0]" valType="color" updates="None" name="color"/>
+        <Param val="rgb" valType="str" updates="None" name="colorSpace"/>
+        <Param val="" valType="str" updates="constant" name="desc"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="False" valType="code" updates="None" name="forceNonSlip"/>
+        <Param val="fixation" valType="code" updates="None" name="name"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="constant" name="skipIf"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="False" valType="bool" updates="None" name="useWindowParams"/>
+      </RoutineSettingsComponent>
+      <TextComponent name="text_3" plugin="None">
+        <Param val="white" valType="color" updates="constant" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="False" valType="code" updates="constant" name="draggable"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="None" valType="str" updates="constant" name="flip"/>
+        <Param val="Arial" valType="str" updates="constant" name="font"/>
+        <Param val="LTR" valType="str" updates="None" name="languageStyle"/>
+        <Param val="0.05" valType="num" updates="constant" name="letterHeight"/>
+        <Param val="text_3" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="(0, 0)" valType="list" updates="constant" name="pos"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="0.5" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="+" valType="str" updates="constant" name="text"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+        <Param val="" valType="num" updates="constant" name="wrapWidth"/>
+      </TextComponent>
+    </Routine>
+    <Routine name="fixation_2">
+      <RoutineSettingsComponent name="fixation_2" plugin="None">
+        <Param val="none" valType="str" updates="None" name="backgroundFit"/>
+        <Param val="" valType="str" updates="None" name="backgroundImg"/>
+        <Param val="$[0,0,0]" valType="color" updates="None" name="color"/>
+        <Param val="rgb" valType="str" updates="None" name="colorSpace"/>
+        <Param val="" valType="str" updates="constant" name="desc"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="False" valType="code" updates="None" name="forceNonSlip"/>
+        <Param val="fixation_2" valType="code" updates="None" name="name"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="constant" name="skipIf"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="False" valType="bool" updates="None" name="useWindowParams"/>
+      </RoutineSettingsComponent>
+      <TextComponent name="text_4" plugin="None">
+        <Param val="white" valType="color" updates="constant" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="False" valType="code" updates="constant" name="draggable"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="None" valType="str" updates="constant" name="flip"/>
+        <Param val="Arial" valType="str" updates="constant" name="font"/>
+        <Param val="LTR" valType="str" updates="None" name="languageStyle"/>
+        <Param val="0.05" valType="num" updates="constant" name="letterHeight"/>
+        <Param val="text_4" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="(0, 0)" valType="list" updates="constant" name="pos"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="0.5" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="+" valType="str" updates="constant" name="text"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+        <Param val="" valType="num" updates="constant" name="wrapWidth"/>
+      </TextComponent>
+    </Routine>
+    <Routine name="ITI">
+      <RoutineSettingsComponent name="ITI" plugin="None">
+        <Param val="none" valType="str" updates="None" name="backgroundFit"/>
+        <Param val="" valType="str" updates="None" name="backgroundImg"/>
+        <Param val="$[0,0,0]" valType="color" updates="None" name="color"/>
+        <Param val="rgb" valType="str" updates="None" name="colorSpace"/>
+        <Param val="" valType="str" updates="constant" name="desc"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="False" valType="code" updates="None" name="forceNonSlip"/>
+        <Param val="ITI" valType="code" updates="None" name="name"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="constant" name="skipIf"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="False" valType="bool" updates="None" name="useWindowParams"/>
+      </RoutineSettingsComponent>
+      <TextComponent name="text_5" plugin="None">
+        <Param val="white" valType="color" updates="constant" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="False" valType="code" updates="constant" name="draggable"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="None" valType="str" updates="constant" name="flip"/>
+        <Param val="Arial" valType="str" updates="constant" name="font"/>
+        <Param val="LTR" valType="str" updates="None" name="languageStyle"/>
+        <Param val="0.05" valType="num" updates="constant" name="letterHeight"/>
+        <Param val="text_5" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="(0, 0)" valType="list" updates="constant" name="pos"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="1.0" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val=" " valType="str" updates="constant" name="text"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+        <Param val="" valType="num" updates="constant" name="wrapWidth"/>
+      </TextComponent>
+    </Routine>
+    <Routine name="ITI_2">
+      <RoutineSettingsComponent name="ITI_2" plugin="None">
+        <Param val="none" valType="str" updates="None" name="backgroundFit"/>
+        <Param val="" valType="str" updates="None" name="backgroundImg"/>
+        <Param val="$[0,0,0]" valType="color" updates="None" name="color"/>
+        <Param val="rgb" valType="str" updates="None" name="colorSpace"/>
+        <Param val="" valType="str" updates="constant" name="desc"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="False" valType="code" updates="None" name="forceNonSlip"/>
+        <Param val="ITI_2" valType="code" updates="None" name="name"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="constant" name="skipIf"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="False" valType="bool" updates="None" name="useWindowParams"/>
+      </RoutineSettingsComponent>
+      <TextComponent name="text_6" plugin="None">
+        <Param val="white" valType="color" updates="constant" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="False" valType="code" updates="constant" name="draggable"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="None" valType="str" updates="constant" name="flip"/>
+        <Param val="Arial" valType="str" updates="constant" name="font"/>
+        <Param val="LTR" valType="str" updates="None" name="languageStyle"/>
+        <Param val="0.05" valType="num" updates="constant" name="letterHeight"/>
+        <Param val="text_6" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="(0, 0)" valType="list" updates="constant" name="pos"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="1.0" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val=" " valType="str" updates="constant" name="text"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+        <Param val="" valType="num" updates="constant" name="wrapWidth"/>
+      </TextComponent>
+    </Routine>
+  </Routines>
+  <Flow>
+    <Routine name="introduction"/>
+    <LoopInitiator loopType="TrialHandler" name="trials_2">
+      <Param name="Selected rows" updates="None" val="" valType="str"/>
+      <Param name="conditions" updates="None" val="[{'ortho_prime': '진로', 'ortho_target': '진압', 'corr_answer': 'j', 'phono_prime': '진로', 'phono_target': '질외', 'corr_answer2': 'j'}, {'ortho_prime': '복용', 'ortho_target': '복리', 'corr_answer': 'j', 'phono_prime': '복용', 'phono_target': '본위', 'corr_answer2': 'j'}, {'ortho_prime': '집합', 'ortho_target': '집념', 'corr_answer': 'j', 'phono_prime': '집합', 'phono_target': '직인', 'corr_answer2': 'j'}, {'ortho_prime': '속어', 'ortho_target': '속내', 'corr_answer': 'j', 'phono_prime': '속어', 'phono_target': '솜옷', 'corr_answer2': 'j'}, {'ortho_prime': '복원', 'ortho_target': '복면', 'corr_answer': 'j', 'phono_prime': '복원', 'phono_target': '본위', 'corr_answer2': 'j'}, {'ortho_prime': '연예', 'ortho_target': '연례', 'corr_answer': 'j', 'phono_prime': '연예', 'phono_target': '열의', 'corr_answer2': 'j'}, {'ortho_prime': '한우', 'ortho_target': '한량', 'corr_answer': 'j', 'phono_prime': '한우', 'phono_target': '학형', 'corr_answer2': 'j'}, {'ortho_prime': '악인', 'ortho_target': '악력', 'corr_answer': 'j', 'phono_prime': '악인', 'phono_target': '안일', 'corr_answer2': 'j'}, {'ortho_prime': '집무', 'ortho_target': '집앞', 'corr_answer': 'j', 'phono_prime': '집합', 'phono_target': '진압', 'corr_answer2': 'j'}, {'ortho_prime': '신입', 'ortho_target': '신록', 'corr_answer': 'j', 'phono_prime': '신입', 'phono_target': '실언', 'corr_answer2': 'j'}, {'ortho_prime': '문인', 'ortho_target': '문란', 'corr_answer': 'j', 'phono_prime': '문인', 'phono_target': '묶음', 'corr_answer2': 'j'}, {'ortho_prime': '속옷', 'ortho_target': '속물', 'corr_answer': 'j', 'phono_prime': '속옷', 'phono_target': '손익', 'corr_answer2': 'j'}, {'ortho_prime': '낙엽', 'ortho_target': '낙향', 'corr_answer': 'j', 'phono_prime': '낙엽', 'phono_target': '난입', 'corr_answer2': 'j'}, {'ortho_prime': '전래', 'ortho_target': '전이', 'corr_answer': 'j', 'phono_prime': '전래', 'phono_target': '젊음', 'corr_answer2': 'j'}, {'ortho_prime': '각오', 'ortho_target': '각목', 'corr_answer': 'j', 'phono_prime': '각오', 'phono_target': '감압', 'corr_answer2': 'j'}, {'ortho_prime': '악화', 'ortho_target': '악어', 'corr_answer': 'j', 'phono_prime': '악화', 'phono_target': '안일', 'corr_answer2': 'j'}, {'ortho_prime': '역학', 'ortho_target': '역마', 'corr_answer': 'j', 'phono_prime': '역학', 'phono_target': '열애', 'corr_answer2': 'j'}, {'ortho_prime': '역량', 'ortho_target': '역행', 'corr_answer': 'j', 'phono_prime': '역량', 'phono_target': '역내', 'corr_answer2': 'j'}, {'ortho_prime': '전역', 'ortho_target': '전류', 'corr_answer': 'j', 'phono_prime': '전역', 'phono_target': '점안', 'corr_answer2': 'j'}, {'ortho_prime': '학회', 'ortho_target': '학업', 'corr_answer': 'j', 'phono_prime': '학회', 'phono_target': '학우', 'corr_answer2': 'j'}, {'ortho_prime': '극회', 'ortho_target': '극락', 'corr_answer': 'j', 'phono_prime': '극회', 'phono_target': '금일', 'corr_answer2': 'j'}, {'ortho_prime': '신예', 'ortho_target': '신령', 'corr_answer': 'j', 'phono_prime': '신예', 'phono_target': '실익', 'corr_answer2': 'j'}, {'ortho_prime': '산악', 'ortho_target': '산란', 'corr_answer': 'j', 'phono_prime': '산악', 'phono_target': '삼월', 'corr_answer2': 'j'}, {'ortho_prime': '전열', 'ortho_target': '전량', 'corr_answer': 'j', 'phono_prime': '전열', 'phono_target': '점안', 'corr_answer2': 'j'}, {'ortho_prime': '단락', 'ortho_target': '단원', 'corr_answer': 'j', 'phono_prime': '복용', 'phono_target': '본위', 'corr_answer2': 'j'}, {'ortho_prime': '격하', 'ortho_target': '격려', 'corr_answer': 'j', 'phono_prime': '격하', 'phono_target': '결여', 'corr_answer2': 'j'}, {'ortho_prime': '낙인', 'ortho_target': '낙하', 'corr_answer': 'j', 'phono_prime': '낙인', 'phono_target': '낟알', 'corr_answer2': 'j'}, {'ortho_prime': '특위', 'ortho_target': '특례', 'corr_answer': 'j', 'phono_prime': '특위', 'phono_target': '틀일', 'corr_answer2': 'j'}, {'ortho_prime': '국왕', 'ortho_target': '국물', 'corr_answer': 'j', 'phono_prime': '국왕', 'phono_target': '군용', 'corr_answer2': 'j'}, {'ortho_prime': '문양', 'ortho_target': '문루', 'corr_answer': 'j', 'phono_prime': '문양', 'phono_target': '묵호', 'corr_answer2': 'j'}, {'ortho_prime': '흑연', 'ortho_target': '흑곳', 'corr_answer': 'f', 'phono_prime': '댓가', 'phono_target': '댙드', 'corr_answer2': 'f'}, {'ortho_prime': '근원', 'ortho_target': '근줜', 'corr_answer': 'f', 'phono_prime': '급류', 'phono_target': '귿냥', 'corr_answer2': 'f'}, {'ortho_prime': '권역', 'ortho_target': '권밧', 'corr_answer': 'f', 'phono_prime': '합리', 'phono_target': '함즈', 'corr_answer2': 'f'}, {'ortho_prime': '점유', 'ortho_target': '점쇼', 'corr_answer': 'f', 'phono_prime': '국원', 'phono_target': '굴익', 'corr_answer2': 'f'}, {'ortho_prime': '간음', 'ortho_target': '간잭', 'corr_answer': 'f', 'phono_prime': '밑술', 'phono_target': '밎축', 'corr_answer2': 'f'}, {'ortho_prime': '팥알', 'ortho_target': '팥덕', 'corr_answer': 'f', 'phono_prime': '밭일', 'phono_target': '반낭', 'corr_answer2': 'f'}, {'ortho_prime': '발음', 'ortho_target': '발쥭', 'corr_answer': 'f', 'phono_prime': '국모', 'phono_target': '굳나', 'corr_answer2': 'f'}, {'ortho_prime': '탄원', 'ortho_target': '탄짇', 'corr_answer': 'f', 'phono_prime': '열연', 'phono_target': '역약', 'corr_answer2': 'f'}, {'ortho_prime': '천일', 'ortho_target': '천젹', 'corr_answer': 'f', 'phono_prime': '전엽', 'phono_target': '저닥', 'corr_answer2': 'f'}, {'ortho_prime': '남용', 'ortho_target': '남춥', 'corr_answer': 'f', 'phono_prime': '텃새', 'phono_target': '턷자', 'corr_answer2': 'f'}, {'ortho_prime': '북어', 'ortho_target': '북네', 'corr_answer': 'f', 'phono_prime': '닭발', 'phono_target': '닥줌', 'corr_answer2': 'f'}, {'ortho_prime': '극우', 'ortho_target': '극헤', 'corr_answer': 'f', 'phono_prime': '칫솔', 'phono_target': '칮석', 'corr_answer2': 'f'}, {'ortho_prime': '원론', 'ortho_target': '원닌', 'corr_answer': 'f', 'phono_prime': '흰옷', 'phono_target': '희쟉', 'corr_answer2': 'f'}, {'ortho_prime': '남여', 'ortho_target': '남즈', 'corr_answer': 'f', 'phono_prime': '진압', 'phono_target': '직핟', 'corr_answer2': 'f'}, {'ortho_prime': '선인', 'ortho_target': '선찹', 'corr_answer': 'f', 'phono_prime': '살육', 'phono_target': '삭하', 'corr_answer2': 'f'}, {'ortho_prime': '식염', 'ortho_target': '식룩', 'corr_answer': 'f', 'phono_prime': '먹이', 'phono_target': '먼닥', 'corr_answer2': 'f'}, {'ortho_prime': '석영', 'ortho_target': '석턀', 'corr_answer': 'f', 'phono_prime': '샛길', 'phono_target': '샡빌', 'corr_answer2': 'f'}, {'ortho_prime': '격론', 'ortho_target': '격둘', 'corr_answer': 'f', 'phono_prime': '흙담', 'phono_target': '흨빝', 'corr_answer2': 'f'}, {'ortho_prime': '뒷짐', 'ortho_target': '뒷넌', 'corr_answer': 'f', 'phono_prime': '득남', 'phono_target': '듣막', 'corr_answer2': 'f'}, {'ortho_prime': '임야', 'ortho_target': '임그', 'corr_answer': 'f', 'phono_prime': '맛나', 'phono_target': '맞머', 'corr_answer2': 'f'}, {'ortho_prime': '복음', 'ortho_target': '복긏', 'corr_answer': 'f', 'phono_prime': '번외', 'phono_target': '벞애', 'corr_answer2': 'f'}, {'ortho_prime': '육안', 'ortho_target': '육탁', 'corr_answer': 'f', 'phono_prime': '신림', 'phono_target': '신렫', 'corr_answer2': 'f'}, {'ortho_prime': '특활', 'ortho_target': '특옄', 'corr_answer': 'f', 'phono_prime': '감응', 'phono_target': '갓웊', 'corr_answer2': 'f'}, {'ortho_prime': '식료', 'ortho_target': '식얻', 'corr_answer': 'f', 'phono_prime': '희열', 'phono_target': '히북', 'corr_answer2': 'f'}, {'ortho_prime': '찻길', 'ortho_target': '찻냉', 'corr_answer': 'f', 'phono_prime': '윗선', 'phono_target': '윛댁', 'corr_answer2': 'f'}, {'ortho_prime': '연안', 'ortho_target': '연밮', 'corr_answer': 'f', 'phono_prime': '늦잠', 'phono_target': '늗각', 'corr_answer2': 'f'}, {'ortho_prime': '착륙', 'ortho_target': '착난', 'corr_answer': 'f', 'phono_prime': '말엽', 'phono_target': '맛얀', 'corr_answer2': 'f'}, {'ortho_prime': '연원', 'ortho_target': '연샥', 'corr_answer': 'f', 'phono_prime': '집념', 'phono_target': '직맨', 'corr_answer2': 'f'}, {'ortho_prime': '돌입', 'ortho_target': '돌갹', 'corr_answer': 'f', 'phono_prime': '꽃잎', 'phono_target': '꼿막', 'corr_answer2': 'f'}, {'ortho_prime': '갯벌', 'ortho_target': '갯남', 'corr_answer': 'f', 'phono_prime': '숙어', 'phono_target': '숩익', 'corr_answer2': 'f'}, {'ortho_prime': '산록', 'ortho_target': '밑천', 'corr_answer': 'j', 'phono_prime': '산록', 'phono_target': '밑천', 'corr_answer2': 'j'}, {'ortho_prime': '돈육', 'ortho_target': '전위', 'corr_answer': 'j', 'phono_prime': '돈육', 'phono_target': '꽃길', 'corr_answer2': 'j'}, {'ortho_prime': '작물', 'ortho_target': '숲속', 'corr_answer': 'j', 'phono_prime': '작물', 'phono_target': '숲속', 'corr_answer2': 'j'}, {'ortho_prime': '완료', 'ortho_target': '군역', 'corr_answer': 'j', 'phono_prime': '완료', 'phono_target': '군역', 'corr_answer2': 'j'}, {'ortho_prime': '돛배', 'ortho_target': '적일', 'corr_answer': 'j', 'phono_prime': '돛배', 'phono_target': '적일', 'corr_answer2': 'j'}, {'ortho_prime': '말엽', 'ortho_target': '국외', 'corr_answer': 'j', 'phono_prime': '말엽', 'phono_target': '국외', 'corr_answer2': 'j'}, {'ortho_prime': '낙랑', 'ortho_target': '돛대', 'corr_answer': 'j', 'phono_prime': '낙랑', 'phono_target': '돛대', 'corr_answer2': 'j'}, {'ortho_prime': '득의', 'ortho_target': '길일', 'corr_answer': 'j', 'phono_prime': '득의', 'phono_target': '길일', 'corr_answer2': 'j'}, {'ortho_prime': '반려', 'ortho_target': '식목', 'corr_answer': 'j', 'phono_prime': '반려', 'phono_target': '식목', 'corr_answer2': 'j'}, {'ortho_prime': '변인', 'ortho_target': '꽃판', 'corr_answer': 'j', 'phono_prime': '변인', 'phono_target': '꽃판', 'corr_answer2': 'j'}, {'ortho_prime': '탈영', 'ortho_target': '진인', 'corr_answer': 'j', 'phono_prime': '탈영', 'phono_target': '진인', 'corr_answer2': 'j'}, {'ortho_prime': '낚지', 'ortho_target': '편력', 'corr_answer': 'j', 'phono_prime': '낚지', 'phono_target': '편력', 'corr_answer2': 'j'}, {'ortho_prime': '입력', 'ortho_target': '잔류', 'corr_answer': 'j', 'phono_prime': '입력', 'phono_target': '입론', 'corr_answer2': 'j'}, {'ortho_prime': '겸용', 'ortho_target': '신라', 'corr_answer': 'j', 'phono_prime': '겸용', 'phono_target': '신라', 'corr_answer2': 'j'}, {'ortho_prime': '폭락', 'ortho_target': '육류', 'corr_answer': 'j', 'phono_prime': '악어', 'phono_target': '빗살', 'corr_answer2': 'j'}, {'ortho_prime': '백의', 'ortho_target': '깃대', 'corr_answer': 'j', 'phono_prime': '백의', 'phono_target': '깃대', 'corr_answer2': 'j'}, {'ortho_prime': '굵기', 'ortho_target': '억양', 'corr_answer': 'j', 'phono_prime': '굵기', 'phono_target': '억양', 'corr_answer2': 'j'}, {'ortho_prime': '격랑', 'ortho_target': '판례', 'corr_answer': 'j', 'phono_prime': '격랑', 'phono_target': '판례', 'corr_answer2': 'j'}, {'ortho_prime': '암염', 'ortho_target': '덧칠', 'corr_answer': 'j', 'phono_prime': '암염', 'phono_target': '덧칠', 'corr_answer2': 'j'}, {'ortho_prime': '집약', 'ortho_target': '법령', 'corr_answer': 'j', 'phono_prime': '집약', 'phono_target': '법령', 'corr_answer2': 'j'}, {'ortho_prime': '손일', 'ortho_target': '발안', 'corr_answer': 'j', 'phono_prime': '손일', 'phono_target': '발안', 'corr_answer2': 'j'}, {'ortho_prime': '함양', 'ortho_target': '본론', 'corr_answer': 'j', 'phono_prime': '함양', 'phono_target': '연리', 'corr_answer2': 'j'}, {'ortho_prime': '찬양', 'ortho_target': '분임', 'corr_answer': 'j', 'phono_prime': '찬양', 'phono_target': '분임', 'corr_answer2': 'j'}, {'ortho_prime': '분원', 'ortho_target': '검역', 'corr_answer': 'j', 'phono_prime': '분원', 'phono_target': '학내', 'corr_answer2': 'j'}, {'ortho_prime': '만료', 'ortho_target': '연인', 'corr_answer': 'j', 'phono_prime': '만료', 'phono_target': '연인', 'corr_answer2': 'j'}, {'ortho_prime': '희극', 'ortho_target': '한입', 'corr_answer': 'j', 'phono_prime': '희극', 'phono_target': '한입', 'corr_answer2': 'j'}, {'ortho_prime': '뒷돈', 'ortho_target': '폭로', 'corr_answer': 'j', 'phono_prime': '뒷돈', 'phono_target': '폭로', 'corr_answer2': 'j'}, {'ortho_prime': '텃밭', 'ortho_target': '낙원', 'corr_answer': 'j', 'phono_prime': '텃밭', 'phono_target': '낙원', 'corr_answer2': 'j'}, {'ortho_prime': '실연', 'ortho_target': '덧셈', 'corr_answer': 'j', 'phono_prime': '관여', 'phono_target': '덧셈', 'corr_answer2': 'j'}, {'ortho_prime': '단오', 'ortho_target': '직립', 'corr_answer': 'j', 'phono_prime': '단오', 'phono_target': '직립', 'corr_answer2': 'j'}, {'ortho_prime': '존엄', 'ortho_target': '즓액', 'corr_answer': 'j', 'phono_prime': '존엄', 'phono_target': '즓액', 'corr_answer2': 'j'}, {'ortho_prime': '적량', 'ortho_target': '저룁', 'corr_answer': 'j', 'phono_prime': '적량', 'phono_target': '저룁', 'corr_answer2': 'j'}, {'ortho_prime': '숙면', 'ortho_target': '쉅뮵', 'corr_answer': 'j', 'phono_prime': '숙면', 'phono_target': '쉅뮵', 'corr_answer2': 'j'}, {'ortho_prime': '꽃병', 'ortho_target': '꺅븬', 'corr_answer': 'j', 'phono_prime': '꽃병', 'phono_target': '꺅븬', 'corr_answer2': 'j'}, {'ortho_prime': '덧니', 'ortho_target': '뒌녕', 'corr_answer': 'j', 'phono_prime': '덧니', 'phono_target': '뒌녕', 'corr_answer2': 'j'}, {'ortho_prime': '합헌', 'ortho_target': '작떵', 'corr_answer': 'f', 'phono_prime': '합헌', 'phono_target': '작떵', 'corr_answer2': 'f'}, {'ortho_prime': '덕일', 'ortho_target': '벞딕', 'corr_answer': 'f', 'phono_prime': '덕일', 'phono_target': '벞딕', 'corr_answer2': 'f'}, {'ortho_prime': '불온', 'ortho_target': '묵쫀', 'corr_answer': 'f', 'phono_prime': '불온', 'phono_target': '묵쫀', 'corr_answer2': 'f'}, {'ortho_prime': '답례', 'ortho_target': '칸혜', 'corr_answer': 'f', 'phono_prime': '답례', 'phono_target': '칸혜', 'corr_answer2': 'f'}, {'ortho_prime': '겸인', 'ortho_target': '녁밉', 'corr_answer': 'f', 'phono_prime': '겸인', 'phono_target': '녁밉', 'corr_answer2': 'f'}, {'ortho_prime': '적인', 'ortho_target': '긱산', 'corr_answer': 'f', 'phono_prime': '적인', 'phono_target': '긱산', 'corr_answer2': 'f'}, {'ortho_prime': '각인', 'ortho_target': '완굥', 'corr_answer': 'f', 'phono_prime': '전래', 'phono_target': '괸뉴', 'corr_answer2': 'f'}, {'ortho_prime': '신월', 'ortho_target': '쥔흴', 'corr_answer': 'f', 'phono_prime': '신월', 'phono_target': '쥔흴', 'corr_answer2': 'f'}, {'ortho_prime': '콧대', 'ortho_target': '흣프', 'corr_answer': 'f', 'phono_prime': '콧대', 'phono_target': '흣프', 'corr_answer2': 'f'}, {'ortho_prime': '박해', 'ortho_target': '혹버', 'corr_answer': 'f', 'phono_prime': '박해', 'phono_target': '혹버', 'corr_answer2': 'f'}, {'ortho_prime': '볼일', 'ortho_target': '봥여', 'corr_answer': 'f', 'phono_prime': '볼일', 'phono_target': '봥여', 'corr_answer2': 'f'}, {'ortho_prime': '칫솔', 'ortho_target': '쵝살', 'corr_answer': 'f', 'phono_prime': '칫솔', 'phono_target': '쵝살', 'corr_answer2': 'f'}, {'ortho_prime': '볏단', 'ortho_target': '백뎜', 'corr_answer': 'f', 'phono_prime': '볏단', 'phono_target': '백뎜', 'corr_answer2': 'f'}, {'ortho_prime': '감원', 'ortho_target': '곁얄', 'corr_answer': 'f', 'phono_prime': '감원', 'phono_target': '곁얄', 'corr_answer2': 'f'}, {'ortho_prime': '일언', 'ortho_target': '읜암', 'corr_answer': 'f', 'phono_prime': '일언', 'phono_target': '읜암', 'corr_answer2': 'f'}, {'ortho_prime': '선임', 'ortho_target': '걱잌', 'corr_answer': 'f', 'phono_prime': '선임', 'phono_target': '걱잌', 'corr_answer2': 'f'}, {'ortho_prime': '번안', 'ortho_target': '넉쌀', 'corr_answer': 'f', 'phono_prime': '번안', 'phono_target': '넉쌀', 'corr_answer2': 'f'}, {'ortho_prime': '쑥잎', 'ortho_target': '뚱징', 'corr_answer': 'f', 'phono_prime': '쑥잎', 'phono_target': '뚱징', 'corr_answer2': 'f'}, {'ortho_prime': '약력', 'ortho_target': '햑엽', 'corr_answer': 'f', 'phono_prime': '약력', 'phono_target': '햑엽', 'corr_answer2': 'f'}, {'ortho_prime': '택일', 'ortho_target': '댐믹', 'corr_answer': 'f', 'phono_prime': '택일', 'phono_target': '댐믹', 'corr_answer2': 'f'}, {'ortho_prime': '범어', 'ortho_target': '딤챠', 'corr_answer': 'f', 'phono_prime': '범어', 'phono_target': '딤챠', 'corr_answer2': 'f'}, {'ortho_prime': '옛적', 'ortho_target': '웃쓱', 'corr_answer': 'f', 'phono_prime': '옛적', 'phono_target': '웃쓱', 'corr_answer2': 'f'}, {'ortho_prime': '한옥', 'ortho_target': '분밧', 'corr_answer': 'f', 'phono_prime': '한옥', 'phono_target': '분밧', 'corr_answer2': 'f'}, {'ortho_prime': '넋인', 'ortho_target': '꾻딘', 'corr_answer': 'f', 'phono_prime': '넋인', 'phono_target': '꾻딘', 'corr_answer2': 'f'}, {'ortho_prime': '실인', 'ortho_target': '결빤', 'corr_answer': 'f', 'phono_prime': '실인', 'phono_target': '결빤', 'corr_answer2': 'f'}, {'ortho_prime': '난리', 'ortho_target': '폭리', 'corr_answer': 'j', 'phono_prime': '난리', 'phono_target': '떨이', 'corr_answer2': 'j'}, {'ortho_prime': '존립', 'ortho_target': '난립', 'corr_answer': 'j', 'phono_prime': '존립', 'phono_target': '몰입', 'corr_answer2': 'j'}, {'ortho_prime': '전락', 'ortho_target': '환락', 'corr_answer': 'j', 'phono_prime': '전락', 'phono_target': '설악', 'corr_answer2': 'j'}, {'ortho_prime': '액면', 'ortho_target': '석면', 'corr_answer': 'j', 'phono_prime': '액면', 'phono_target': '금연', 'corr_answer2': 'j'}, {'ortho_prime': '관여', 'ortho_target': '잔여', 'corr_answer': 'j', 'phono_prime': '관여', 'phono_target': '숙녀', 'corr_answer2': 'j'}, {'ortho_prime': '곤란', 'ortho_target': '민란', 'corr_answer': 'j', 'phono_prime': '곤란', 'phono_target': '발안', 'corr_answer2': 'j'}, {'ortho_prime': '실록', 'ortho_target': '관록', 'corr_answer': 'j', 'phono_prime': '실록', 'phono_target': '탈옥', 'corr_answer2': 'j'}, {'ortho_prime': '격문', 'ortho_target': '입문', 'corr_answer': 'j', 'phono_prime': '격문', 'phono_target': '음운', 'corr_answer2': 'j'}, {'ortho_prime': '연역', 'ortho_target': '직역', 'corr_answer': 'j', 'phono_prime': '연역', 'phono_target': '악력', 'corr_answer2': 'j'}, {'ortho_prime': '끝말', 'ortho_target': '녹말', 'corr_answer': 'j', 'phono_prime': '끝말', 'phono_target': '밤알', 'corr_answer2': 'j'}, {'ortho_prime': '꽃길', 'ortho_target': '빗길', 'corr_answer': 'j', 'phono_prime': '꽃길', 'phono_target': '밖일', 'corr_answer2': 'j'}, {'ortho_prime': '착오', 'ortho_target': '혐오', 'corr_answer': 'j', 'phono_prime': '백마', 'phono_target': '금아', 'corr_answer2': 'j'}, {'ortho_prime': '득남', 'ortho_target': '석남', 'corr_answer': 'j', 'phono_prime': '득남', 'phono_target': '간암', 'corr_answer2': 'j'}, {'ortho_prime': '옆방', 'ortho_target': '셋방', 'corr_answer': 'j', 'phono_prime': '옆방', 'phono_target': '흰빵', 'corr_answer2': 'j'}, {'ortho_prime': '숙명', 'ortho_target': '학명', 'corr_answer': 'j', 'phono_prime': '뗏목', 'phono_target': '임옥', 'corr_answer2': 'j'}, {'ortho_prime': '푯말', 'ortho_target': '막말', 'corr_answer': 'j', 'phono_prime': '푯말', 'phono_target': '밤알', 'corr_answer2': 'j'}, {'ortho_prime': '반란', 'ortho_target': '착란', 'corr_answer': 'j', 'phono_prime': '반란', 'phono_target': '혈안', 'corr_answer2': 'j'}, {'ortho_prime': '측량', 'ortho_target': '납량', 'corr_answer': 'j', 'phono_prime': '액면', 'phono_target': '심연', 'corr_answer2': 'j'}, {'ortho_prime': '실용', 'ortho_target': '착용', 'corr_answer': 'j', 'phono_prime': '득남', 'phono_target': '순암', 'corr_answer2': 'j'}, {'ortho_prime': '목록', 'ortho_target': '순록', 'corr_answer': 'j', 'phono_prime': '목록', 'phono_target': '탈옥', 'corr_answer2': 'j'}, {'ortho_prime': '입론', 'ortho_target': '국론', 'corr_answer': 'j', 'phono_prime': '입론', 'phono_target': '변온', 'corr_answer2': 'j'}, {'ortho_prime': '톱니', 'ortho_target': '앞니', 'corr_answer': 'j', 'phono_prime': '톱니', 'phono_target': '십리', 'corr_answer2': 'j'}, {'ortho_prime': '목련', 'ortho_target': '숙련', 'corr_answer': 'j', 'phono_prime': '목련', 'phono_target': '만연', 'corr_answer2': 'j'}, {'ortho_prime': '갈잎', 'ortho_target': '불입', 'corr_answer': 'j', 'phono_prime': '갈잎', 'phono_target': '분립', 'corr_answer2': 'j'}, {'ortho_prime': '식모', 'ortho_target': '국모', 'corr_answer': 'j', 'phono_prime': '식모', 'phono_target': '혐오', 'corr_answer2': 'j'}, {'ortho_prime': '학내', 'ortho_target': '풋내', 'corr_answer': 'j', 'phono_prime': '학내', 'phono_target': '편애', 'corr_answer2': 'j'}, {'ortho_prime': '연리', 'ortho_target': '순리', 'corr_answer': 'j', 'phono_prime': '연리', 'phono_target': '떨이', 'corr_answer2': 'j'}, {'ortho_prime': '남안', 'ortho_target': '점안', 'corr_answer': 'j', 'phono_prime': '남안', 'phono_target': '덕만', 'corr_answer2': 'j'}, {'ortho_prime': '뗏목', 'ortho_target': '접목', 'corr_answer': 'j', 'phono_prime': '숙명', 'phono_target': '감영', 'corr_answer2': 'j'}, {'ortho_prime': '검인', 'ortho_target': '흡인', 'corr_answer': 'j', 'phono_prime': '검인', 'phono_target': '국민', 'corr_answer2': 'j'}, {'ortho_prime': '밀알', 'ortho_target': '깃알', 'corr_answer': 'f', 'phono_prime': '잣대', 'phono_target': '깅때', 'corr_answer2': 'f'}, {'ortho_prime': '신영', 'ortho_target': '쟡영', 'corr_answer': 'f', 'phono_prime': '악역', 'phono_target': '옹격', 'corr_answer2': 'f'}, {'ortho_prime': '폭우', 'ortho_target': '혐우', 'corr_answer': 'f', 'phono_prime': '적멸', 'phono_target': '쯤멸', 'corr_answer2': 'f'}, {'ortho_prime': '선염', 'ortho_target': '뱍염', 'corr_answer': 'f', 'phono_prime': '관아', 'phono_target': '짝나', 'corr_answer2': 'f'}, {'ortho_prime': '연어', 'ortho_target': '결어', 'corr_answer': 'f', 'phono_prime': '백옥', 'phono_target': '맞곡', 'corr_answer2': 'f'}, {'ortho_prime': '일연', 'ortho_target': '잡연', 'corr_answer': 'f', 'phono_prime': '발인', 'phono_target': '엳린', 'corr_answer2': 'f'}, {'ortho_prime': '젖소', 'ortho_target': '긍소', 'corr_answer': 'f', 'phono_prime': '역량', 'phono_target': '절냥', 'corr_answer2': 'f'}, {'ortho_prime': '맛살', 'ortho_target': '댁살', 'corr_answer': 'f', 'phono_prime': '순은', 'phono_target': '눙는', 'corr_answer2': 'f'}, {'ortho_prime': '한의', 'ortho_target': '잰의', 'corr_answer': 'f', 'phono_prime': '급료', 'phono_target': '결뇨', 'corr_answer2': 'f'}, {'ortho_prime': '면인', 'ortho_target': '볌인', 'corr_answer': 'f', 'phono_prime': '닭띠', 'phono_target': '롯띠', 'corr_answer2': 'f'}, {'ortho_prime': '앞발', 'ortho_target': '탠발', 'corr_answer': 'f', 'phono_prime': '역리', 'phono_target': '척니', 'corr_answer2': 'f'}, {'ortho_prime': '한랭', 'ortho_target': '댓랭', 'corr_answer': 'f', 'phono_prime': '심야', 'phono_target': '굼먀', 'corr_answer2': 'f'}, {'ortho_prime': '입헌', 'ortho_target': '잼헌', 'corr_answer': 'f', 'phono_prime': '국학', 'phono_target': '욱칵', 'corr_answer2': 'f'}, {'ortho_prime': '뒷목', 'ortho_target': '밮목', 'corr_answer': 'f', 'phono_prime': '맏형', 'phono_target': '받텽', 'corr_answer2': 'f'}, {'ortho_prime': '음영', 'ortho_target': '랜영', 'corr_answer': 'f', 'phono_prime': '합류', 'phono_target': '밤뉴', 'corr_answer2': 'f'}, {'ortho_prime': '법열', 'ortho_target': '졈열', 'corr_answer': 'f', 'phono_prime': '핏빛', 'phono_target': '잎빋', 'corr_answer2': 'f'}, {'ortho_prime': '열연', 'ortho_target': '캄연', 'corr_answer': 'f', 'phono_prime': '함안', 'phono_target': '긔만', 'corr_answer2': 'f'}, {'ortho_prime': '맥락', 'ortho_target': '짇락', 'corr_answer': 'f', 'phono_prime': '혹한', 'phono_target': '뷱한', 'corr_answer2': 'f'}, {'ortho_prime': '몰입', 'ortho_target': '깃입', 'corr_answer': 'f', 'phono_prime': '순은', 'phono_target': '킫는', 'corr_answer2': 'f'}, {'ortho_prime': '촉매', 'ortho_target': '텰매', 'corr_answer': 'f', 'phono_prime': '길일', 'phono_target': '샏릴', 'corr_answer2': 'f'}, {'ortho_prime': '복무', 'ortho_target': '산무', 'corr_answer': 'f', 'phono_prime': '곤란', 'phono_target': '볼난', 'corr_answer2': 'f'}, {'ortho_prime': '앞집', 'ortho_target': '샴집', 'corr_answer': 'f', 'phono_prime': '특위', 'phono_target': '챈뒤', 'corr_answer2': 'f'}, {'ortho_prime': '문예', 'ortho_target': '사예', 'corr_answer': 'f', 'phono_prime': '육왕', 'phono_target': '츤광', 'corr_answer2': 'f'}, {'ortho_prime': '뒷심', 'ortho_target': '질심', 'corr_answer': 'f', 'phono_prime': '속력', 'phono_target': '봐녁', 'corr_answer2': 'f'}, {'ortho_prime': '임용', 'ortho_target': '프용', 'corr_answer': 'f', 'phono_prime': '집합', 'phono_target': '셋팝', 'corr_answer2': 'f'}, {'ortho_prime': '숙맥', 'ortho_target': '밴맥', 'corr_answer': 'f', 'phono_prime': '현악', 'phono_target': '핀낙', 'corr_answer2': 'f'}, {'ortho_prime': '첫주', 'ortho_target': '판주', 'corr_answer': 'f', 'phono_prime': '콧대', 'phono_target': '즤대', 'corr_answer2': 'f'}, {'ortho_prime': '환아', 'ortho_target': '섶아', 'corr_answer': 'f', 'phono_prime': '박해', 'phono_target': '픅캐', 'corr_answer2': 'f'}, {'ortho_prime': '납입', 'ortho_target': '텍입', 'corr_answer': 'f', 'phono_prime': '갯골', 'phono_target': '킥꼴', 'corr_answer2': 'f'}, {'ortho_prime': '전언', 'ortho_target': '큽언', 'corr_answer': 'f', 'phono_prime': '식용', 'phono_target': '질굥', 'corr_answer2': 'f'}]" valType="str"/>
+      <Param name="conditionsFile" updates="None" val="$conditions_file" valType="file"/>
+      <Param name="endPoints" updates="None" val="[0, 1]" valType="num"/>
+      <Param name="isTrials" updates="None" val="True" valType="bool"/>
+      <Param name="loopType" updates="None" val="sequential" valType="str"/>
+      <Param name="nReps" updates="None" val="1" valType="num"/>
+      <Param name="name" updates="None" val="trials_2" valType="code"/>
+      <Param name="random seed" updates="None" val="" valType="code"/>
+    </LoopInitiator>
+    <Routine name="fixation_2"/>
+    <Routine name="visual_masking2"/>
+    <Routine name="prime_longSOA"/>
+    <Routine name="target2"/>
+    <Routine name="ITI_2"/>
+    <LoopTerminator name="trials_2"/>
+    <Routine name="finishing"/>
+  </Flow>
+</PsychoPy2experiment>
